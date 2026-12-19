@@ -1,0 +1,18 @@
+Origin: Switchboard
+Label: Switchboard
+Suite: stable
+Codename: stable
+Date: Sat, 19 Dec 2026 10:54:08 +0000
+Architectures: amd64 arm64
+Components: main
+Description: Switchboard, a local dashboard for Claude Code and Codex sessions
+MD5Sum:
+ 1953605ae4d797fdfff6123557c99eb4 2357 main/binary-amd64/Packages
+ 147d35a3c58a5727f11b7b4172c36921 676 main/binary-amd64/Packages.gz
+ ad457c24405dc838bb2fc827a76fbdf4 2357 main/binary-arm64/Packages
+ 96fe3561d32af3fe71c36c1f9d017963 676 main/binary-arm64/Packages.gz
+SHA256:
+ 86dc76c1cf76dffbb0617289882b1ff8d0923364343e0e7363a0fbf15ba8ff5c 2357 main/binary-amd64/Packages
+ 5ebf74ae32af0a018742d58a50c3c618741542582dc3a31cc95643c478c0ff01 676 main/binary-amd64/Packages.gz
+ 45341b488bb3362c5e395ec4b95fccd8b71a348aa580045c3bcdf1226d117fa2 2357 main/binary-arm64/Packages
+ 8708fe733bfe4263ecb6773e627d86ae86e29712147fc1bb9564f618bfb4a127 676 main/binary-arm64/Packages.gz

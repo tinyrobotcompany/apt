@@ -1,0 +1,53 @@
+Package: switchboard
+Version: 0.68.1
+Architecture: arm64
+Maintainer: Tiny Robot Company <https://github.com/tinyrobotcompany/Switchboard/issues>
+Installed-Size: 50062
+Depends: tmux (>= 3.4), libc6, libstdc++6, libgcc-s1, libssl3t64 | libssl3, ca-certificates
+Section: devel
+Priority: optional
+Homepage: https://github.com/tinyrobotcompany/Switchboard
+Description: Local dashboard for your Claude Code and Codex sessions
+ Switchboard shows every Claude Code and Codex session on this computer on one
+ page in Google Chrome, and runs agents in its own tmux server. Run switchboard
+ to start it.
+Filename: pool/main/s/switchboard/switchboard_0.68.1_arm64.deb
+Size: 43383298
+MD5sum: 6d6ac48046785c2b10edcb3ced3ea541
+SHA256: 584720256fb9298ebfe2059f6a7dc2d6475b5a9009c6da0af32c55c552d7691f
+
+Package: switchboard
+Version: 0.68.0
+Architecture: arm64
+Maintainer: Tiny Robot Company <https://github.com/tinyrobotcompany/Switchboard/issues>
+Installed-Size: 50062
+Depends: tmux (>= 3.4), libc6, libstdc++6, libgcc-s1, libssl3t64 | libssl3, ca-certificates
+Section: devel
+Priority: optional
+Homepage: https://github.com/tinyrobotcompany/Switchboard
+Description: Local dashboard for your Claude Code and Codex sessions
+ Switchboard shows every Claude Code and Codex session on this computer on one
+ page in Google Chrome, and runs agents in its own tmux server. Run switchboard
+ to start it.
+Filename: pool/main/s/switchboard/switchboard_0.68.0_arm64.deb
+Size: 43382830
+MD5sum: f1bf58bfd0d62d3901aec494bdb85ccc
+SHA256: d150041e9e63b3334b3eabc9fdaf9dbf361641f587861e15273d5cb4a6462c38
+
+Package: switchboard
+Version: 0.67.0
+Architecture: arm64
+Maintainer: Tiny Robot Company <https://github.com/tinyrobotcompany/Switchboard/issues>
+Installed-Size: 50060
+Depends: tmux (>= 3.4), libc6, libstdc++6, libgcc-s1, libssl3t64 | libssl3, ca-certificates
+Section: devel
+Priority: optional
+Homepage: https://github.com/tinyrobotcompany/Switchboard
+Description: Local dashboard for your Claude Code and Codex sessions
+ Switchboard shows every Claude Code and Codex session on this computer on one
+ page in Google Chrome, and runs agents in its own tmux server. Run switchboard
+ to start it.
+Filename: pool/main/s/switchboard/switchboard_0.67.0_arm64.deb
+Size: 43381318
+MD5sum: f105cdc7374f15cb5408ead279a8cc47
+SHA256: fa53a1833863a8ff3a1b55ef2e7ba929e489f64277a029c3d66b032869667f36
