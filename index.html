@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Switchboard apt repository</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:46rem;margin:3rem auto;padding:0 1rem}pre{background:#f4f4f5;padding:1rem;overflow-x:auto}</style></head>
+<body>
+<h1>Switchboard apt repository</h1>
+<p><a href="https://github.com/tinyrobotcompany/Switchboard">Switchboard</a> for Ubuntu 24.04+ and Debian 13+, on amd64 and arm64.
+Add the repository once, trusting its key for this repository only:</p>
+<pre>sudo install -d -m 0755 /etc/apt/keyrings
+curl -fsSL https://tinyrobotcompany.github.io/apt/switchboard-archive-keyring.gpg | sudo tee /etc/apt/keyrings/switchboard.gpg &gt; /dev/null
+echo "deb [signed-by=/etc/apt/keyrings/switchboard.gpg] https://tinyrobotcompany.github.io/apt stable main" | sudo tee /etc/apt/sources.list.d/switchboard.list
+sudo apt update
+sudo apt install switchboard</pre>
+<p>Then run <code>switchboard</code>. New releases come with <code>sudo apt update &amp;&amp; sudo apt upgrade</code>.</p>
+<p>Versions here: 0.76.0, 0.75.0, 0.74.0. Older ones are attached to their
+<a href="https://github.com/tinyrobotcompany/Switchboard/releases">GitHub releases</a>.</p>
+</body>
+</html>
