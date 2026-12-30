@@ -1,0 +1,28 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Switchboard
+Label: Switchboard
+Suite: stable
+Codename: stable
+Date: Wed, 30 Dec 2026 11:44:00 +0000
+Architectures: amd64 arm64
+Components: main
+Description: Switchboard, a local dashboard for Claude Code and Codex sessions
+MD5Sum:
+ 6ceee3b7ae974d027be43999d5eddeb0 2357 main/binary-amd64/Packages
+ ef09aa8200406db1bff382e17cd890df 681 main/binary-amd64/Packages.gz
+ 975d84e1421d80387c6b67868a3618b1 2357 main/binary-arm64/Packages
+ 3351b84581b39db696ce349b9b7ac6aa 681 main/binary-arm64/Packages.gz
+SHA256:
+ 1261aebc45591a853e26dece4e30fc835c8f058c062e749d6a6fe8a7dfa712c1 2357 main/binary-amd64/Packages
+ 40cc5afc3ffd8b38d7526ace1739a67e82149f6c00a133d8d4190614a60a2044 681 main/binary-amd64/Packages.gz
+ 63845ea519571ce970a8100d44667fbdcd00779a6d1f69c582b61f6d3e1715b7 2357 main/binary-arm64/Packages
+ 0b3b0d877912a5e7a1d4a4fbbcf5574ed2f574740cca0c23f6f222fffac8d4e3 681 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQerHtEhUy2uKocZOCAvWnyFFfzagUCazTugQAKCRCAvWnyFFfz
+ajpkAP0UoHg1HaWJVluLhqU1pNtjwHwocE2Gx7osxhlCJ2sbdgD9GSL3ajTksQ7Y
+L5cddGaqHyd7O2HvaQcGtiSZvqnUlA4=
+=J9uL
+-----END PGP SIGNATURE-----
